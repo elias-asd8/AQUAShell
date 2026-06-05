@@ -7,7 +7,7 @@ i also added the wallpapers that i used for AQUAShell
 paste this block in ur linux distro
 
 ```bash
-git clone
+git clone https://github.com/elias-asd8/AQUAShell.git
 cd AQUAShell
 ```
 u can do anything u want with these, Have fun! :)
